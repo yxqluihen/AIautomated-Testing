@@ -1,0 +1,139 @@
+# 环境变量和敏感信息
+.env
+.env.local
+.env.*.local
+.env.bak
+*.env
+
+# 密钥和凭证
+*.key
+*.pem
+*.crt
+credentials.json
+serviceAccountKey.json
+config/secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.cover
+*.py,cover
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.eslintcache
+
+# 前端构建目录
+dist/
+build/
+.next/
+out/
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# AI 助手配置（可能包含个人配置）
+.claude/settings.local.json
+.qoder/
+
+# 操作系统
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 日志文件
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# 临时文件
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.swp
+*.bak
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 缓存
+.cache/
+.parcel-cache/
+.turbo/
+.vercel
+
+# 其他可能包含敏感信息的文件
+docker-compose.override.yml
+*.local
+private/
+secret/

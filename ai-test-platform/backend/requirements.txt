@@ -1,0 +1,30 @@
+# AI自动化测试平台 - 后端依赖
+
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.23
+pymysql==1.1.0
+# MySQLdb替换为pymysql（更易安装）
+redis==5.0.1
+
+# AI集成
+# 阿里云百炼SDK
+# pip install alibabacloud-bailian20231208
+
+# 文件处理
+python-docx==1.1.0
+PyPDF2==3.0.1
+openpyxl==3.1.2
+# xmindparser需要手动安装或使用其他库
+
+# 网页爬取
+selenium==4.15.2
+beautifulsoup4==4.12.2
+requests==2.31.0
+
+# 工具
+python-dotenv==1.0.0
